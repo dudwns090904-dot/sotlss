@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시험 결과 알림 서비스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📘 시험 결과 알림</h1>
+    <p>학교 성적을 카톡처럼 간단히 확인하세요!</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>학생 정보 입력</h2>
+      <form id="resultForm">
+        <label for="studentName">이름:</label>
+        <input type="text" id="studentName" required>
+
+        <label for="examScore">시험 점수:</label>
+        <input type="number" id="examScore" step="0.1" required>
+
+        <label for="maxScore">최고 점수:</label>
+        <input type="number" id="maxScore" step="0.1" value="100" required>
+
+        <button type="submit">결과 저장</button>
+      </form>
+    </section>
+
+    <section class="result-section">
+      <h2>📩 내 카톡 알림</h2>
+      <div id="messageBox" class="message-box">
+        아직 저장된 결과가 없습니다.
+      </div>
+      <button id="showResultBtn" class="show-btn" disabled>점수 확인하기</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      더 자세한 성적은 
+      <a href="https://school.gyo6.net/gnet/main.do?sysId=gnet" target="_blank">
+        학교 홈페이지
+      </a>에서 확인하세요.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
